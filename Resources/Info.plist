@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key><string>Thread Updater</string>
+    <key>CFBundleDisplayName</key><string>Thread Updater</string>
+    <key>CFBundleIdentifier</key><string>local.threadupdater</string>
+    <key>CFBundleExecutable</key><string>ThreadUpdater</string>
+    <key>CFBundleIconFile</key><string>AppIcon</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>1.0</string>
+    <key>CFBundleVersion</key><string>1</string>
+    <key>LSMinimumSystemVersion</key><string>15.4</string>
+    <key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSLocalNetworkUsageDescription</key>
+    <string>Thread Updater communique avec vos objets Matter sur le réseau local pour lire leur version et installer les mises à jour.</string>
+    <key>NSBluetoothAlwaysUsageDescription</key>
+    <string>Le framework Matter peut utiliser le Bluetooth pour trouver et jumeler vos objets IKEA.</string>
+    <key>NSBonjourServices</key>
+    <array>
+        <string>_matter._tcp</string>
+        <string>_matterc._udp</string>
+        <string>_matterd._udp</string>
+    </array>
+</dict>
+</plist>
