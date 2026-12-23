@@ -2,8 +2,6 @@
 
 # Thread Updater
 
-*Mises à jour de firmware pour objets IKEA Matter — anciennement « IKEA Connect ».*
-
 Petite app macOS (SwiftUI, ~700 Ko, aucune dépendance) pour mettre à jour le firmware des objets
 **IKEA Matter-over-Thread** appairés directement à Apple Maison, sans hub DIRIGERA.
 
